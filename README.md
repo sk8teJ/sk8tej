@@ -18,7 +18,7 @@
 
 I use independent projects to develop practical skills in applied AI, automation, data analysis and software development. I focus on clear problem definitions, understandable solutions and testing the functionality I build.
 
-> The projects below are educational and independent work, not commercial deployments.
+> These are independent projects, not commercial deployments.
 
 ## Featured projects
 

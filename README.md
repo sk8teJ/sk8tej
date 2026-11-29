@@ -1,115 +1,112 @@
 <div align="center">
 
-<a href="https://github.com/sk8teJ">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:2563eb,100:06b6d4&height=230&section=header&text=Yaroslav%20Prokoshkin&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%BD%D1%8B%D0%B9%20%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%20%7C%20AI%20%D0%B8%20%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F&descAlignY=58&descSize=18" width="100%" />
-</a>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080b18,45:14213d,100:00d4ff&height=250&section=header&text=Ярослав%20Прокошкин&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Системный%20аналитик%20%7C%20AI%20%26%20автоматизация&descAlignY=60&descSize=18" width="100%" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Prevrashchayu+biznes-zadachi+v+ponyatnye+sistemy;Trebovaniya+%E2%86%92+logika+%E2%86%92+gotovoe+reshenie;AI+%7C+Dannye+%7C+Integratsii" alt="Анимированная строка о системном анализе и автоматизации" /></a>
+<a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2600&pause=850&color=38BDF8&center=true&vCenter=true&width=760&lines=%D0%9F%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B6%D1%83+%D0%B8%D0%B4%D0%B5%D0%B8+%D0%B2+%D0%BF%D0%BE%D0%BD%D1%8F%D1%82%D0%BD%D1%8B%D0%B5+%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B;%D0%A2%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F+%E2%86%92+%D0%BB%D0%BE%D0%B3%D0%B8%D0%BA%D0%B0+%E2%86%92+%D1%80%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%82;AI+%D0%B8+%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F+%7C+%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5+%7C+API" alt="Анимированный текст о системном анализе" /></a>
 
-<p>
-  <a href="https://yaroslav-portfolio.yaroslav-prokoshkin2134.workers.dev"><img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=googlechrome&logoColor=38bdf8" /></a>
-  <a href="https://github.com/sk8teJ?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0f172a?style=for-the-badge&logo=github&logoColor=ffffff" /></a>
-  <a href="https://github.com/sk8teJ"><img src="https://komarev.com/ghpvc/?username=sk8teJ&style=for-the-badge&color=0ea5e9&label=PROFILE+VIEWS" /></a>
-</p>
+<br/>
+
+<a href="https://yaroslav-portfolio.yaroslav-prokoshkin2134.workers.dev"><img src="https://img.shields.io/badge/МОЁ_ПОРТФОЛИО-101827?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" /></a>
+<a href="https://github.com/sk8teJ?tab=repositories"><img src="https://img.shields.io/badge/МОИ_ПРОЕКТЫ-101827?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="mailto:yaroslav.prokoshkin2134@gmail.com"><img src="https://img.shields.io/badge/НАПИСАТЬ_МНЕ-101827?style=for-the-badge&logo=gmail&logoColor=EA4335" /></a>
 
 </div>
 
-## 🧭 Обо мне
+<br/>
 
-Я системный аналитик. Помогаю превращать бизнес-задачи в понятные требования, сценарии, правила, интеграции и решения, которые можно проверить.
+## Привет! Я Ярослав 👋
 
-**От бизнес-задачи — к понятной логике и работающему продукту.**
+Системный аналитик на стыке **бизнеса, данных и разработки**. Разбираю сложные процессы, формулирую требования и помогаю доводить идеи до работающих решений.
 
-## ⚡ Чем занимаюсь
+> **Понять задачу → выстроить логику → запустить решение.**
+
+## Чем занимаюсь
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3>🔍 Анализ и требования</h3>
 
-- Функциональные и нефункциональные требования
-- User Story, Use Case и критерии приёмки
-- Моделирование процессов AS-IS / TO-BE
-- Пограничные сценарии и бизнес-правила
+### 🔎 Анализ и проектирование
+- Сбор и формализация требований
+- User Story, Use Case, критерии приёмки
+- AS-IS / TO-BE и бизнес-правила
+- Сценарии, исключения и edge cases
+
 </td>
 <td width="50%" valign="top">
-<h3>🔗 Системы и интеграции</h3>
 
+### 🔌 Системы и автоматизация
 - REST API, HTTP, JSON
-- Автоматизация в Telegram и n8n
-- Реляционные модели данных
-- PostgreSQL и аналитика на SQL
+- Интеграции и Telegram-боты
+- Автоматизация процессов в n8n
+- PostgreSQL, SQL и аналитика данных
+
 </td>
 </tr>
 </table>
 
-## 🛠️ Технологии
+## Избранные проекты
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 [AI Knowledge Assistant](https://github.com/sk8teJ/ai-knowledge-assistant)
+Ищет ответы в PDF, DOCX и TXT и показывает источники.
+
+`Python` · `Gemini` · `RAG` · `ChromaDB`
+
+</td>
+<td width="50%" valign="top">
+
+### 📨 [AI Request Manager](https://github.com/sk8teJ/ai-request-manager)
+Разбирает обращения из Telegram: классифицирует, приоритизирует и направляет их.
+
+`n8n` · `Gemini` · `Telegram`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📊 [Business Process Analytics](https://github.com/sk8teJ/business-process-analytics)
+Панель для анализа метрик процессов и оценки эффекта автоматизации.
+
+`Python` · `PostgreSQL` · `Pandas` · `Plotly`
+
+</td>
+<td width="50%" valign="top">
+
+### 🌐 [Портфолио](https://github.com/sk8teJ/yaroslav-portfolio)
+Кейсы по системному анализу, Prompt Engineering и AI Automation.
+
+<a href="https://yaroslav-portfolio.yaroslav-prokoshkin2134.workers.dev">Открыть сайт ↗</a>
+
+</td>
+</tr>
+</table>
+
+## Инструменты
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python,postgres,js,html,css,git,github,docker" />
-</p>
-
-<p align="center">
+<img src="https://skillicons.dev/icons?i=python,postgres,js,html,css,git,github,docker" alt="Python, PostgreSQL, JavaScript, HTML, CSS, Git, GitHub, Docker" />
+<br/><br/>
 <img src="https://img.shields.io/badge/LLM-Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white" />
 <img src="https://img.shields.io/badge/Automation-n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
 <img src="https://img.shields.io/badge/Data-Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/UI-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+<img src="https://img.shields.io/badge/Apps-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
 </p>
 
-## 🚀 Избранные проекты
+## 🐍 Мои вклады — поймай коммиты
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3>🤖 <a href="https://github.com/sk8teJ/ai-knowledge-assistant">AI Knowledge Assistant</a></h3>
-RAG-ассистент для поиска по PDF, DOCX и TXT с ответами и ссылками на источники.
-
-<strong>Python · Streamlit · Gemini · ChromaDB</strong>
-</td>
-<td width="50%" valign="top">
-<h3>📨 <a href="https://github.com/sk8teJ/ai-request-manager">AI Request Manager</a></h3>
-Автоматизация обращений из Telegram: классификация, приоритизация, маршрутизация и уведомления.
-
-<strong>n8n · Gemini · Telegram</strong>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>📊 <a href="https://github.com/sk8teJ/business-process-analytics">Business Process Analytics</a></h3>
-Метрики процессов, SQL-аналитика и расчёт эффекта автоматизации в интерактивной панели.
-
-<strong>Python · PostgreSQL · Pandas · Plotly</strong>
-</td>
-<td width="50%" valign="top">
-<h3>🌐 <a href="https://github.com/sk8teJ/yaroslav-portfolio">Portfolio</a></h3>
-Портфолио о системном анализе, Prompt Engineering и AI Automation.
-</td>
-</tr>
-</table>
-
-## 📈 Активность на GitHub
-
-<div align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=sk8teJ&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sk8teJ&layout=compact&theme=tokyonight&hide_border=true" />
-</div>
-
-<div align="center">
-<img src="https://streak-stats.demolab.com?user=sk8teJ&theme=tokyonight&hide_border=true" />
-</div>
-
-## 🐍 Змейка вкладов GitHub
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/sk8teJ/sk8tej/output/github-contribution-grid-snake.svg" width="100%" />
-</div>
+<p align="center">
+<img src="https://raw.githubusercontent.com/sk8teJ/sk8tej/output/github-contribution-grid-snake.svg" alt="Анимированная змейка на графике вкладов GitHub" width="100%" />
+</p>
 
 <div align="center">
 
-### Давай создадим что-нибудь полезное.
+**Есть интересная задача?** [Напиши мне](mailto:yaroslav.prokoshkin2134@gmail.com) · [Портфолио ↗](https://yaroslav-portfolio.yaroslav-prokoshkin2134.workers.dev)
 
-<a href="mailto:yaroslav.prokoshkin2134@gmail.com">Contact me</a> · <a href="https://github.com/sk8teJ?tab=repositories">Explore my repositories</a>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:2563eb,100:0f172a&height=110&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,55:14213d,100:080b18&height=110&section=footer" width="100%" />
 
 </div>

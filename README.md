@@ -1,10 +1,10 @@
 <div align="center">
 
 <a href="https://github.com/sk8teJ">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:2563eb,100:06b6d4&height=230&section=header&text=Yaroslav%20Prokoshkin&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=System%20Analyst%20%7C%20AI%20%26%20Automation&descAlignY=58&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:2563eb,100:06b6d4&height=230&section=header&text=Yaroslav%20Prokoshkin&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Системный%20аналитик%20%7C%20AI%20и%20автоматизация&descAlignY=58&descSize=18" width="100%" />
 </a>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Turning+business+problems+into+clear+systems;Requirements+%E2%86%92+logic+%E2%86%92+working+solutions;AI+automation+%7C+Data+%7C+Integrations" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Превращаю+бизнес-задачи+в+понятные+системы;Требования+%E2%86%92+логика+%E2%86%92+готовое+решение;AI+%7C+Данные+%7C+Интеграции" alt="Анимированная строка о системном анализе и автоматизации" /></a>
 
 <p>
   <a href="https://yaroslav-portfolio.yaroslav-prokoshkin2134.workers.dev"><img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=googlechrome&logoColor=38bdf8" /></a>
@@ -101,7 +101,7 @@ RAG-ассистент для поиска по PDF, DOCX и TXT с ответа
 ## 🐍 Змейка вкладов GitHub
 
 <div align="center">
-<p>Анимация появится после настройки GitHub Actions для генерации SVG.</p>
+<img src="https://raw.githubusercontent.com/sk8teJ/sk8tej/output/github-contribution-grid-snake.svg" alt="Змейка, которая пробегает по сетке вкладов GitHub" width="100%" />
 </div>
 
 <div align="center">

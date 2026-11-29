@@ -108,7 +108,7 @@ A visual portfolio about system analysis, Prompt Engineering and AI Automation.
 
 ### Let’s build something useful.
 
-<a href="mailto:your-email@example.com">Contact me</a> · <a href="https://github.com/sk8teJ?tab=repositories">Explore my repositories</a>
+<a href="mailto:yaroslav.prokoshkin2134@gmail.com">Contact me</a> · <a href="https://github.com/sk8teJ?tab=repositories">Explore my repositories</a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:2563eb,100:0f172a&height=110&section=footer" width="100%" />
 

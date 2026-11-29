@@ -1,11 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080b18,45:14213d,100:00d4ff&height=250&section=header&text=Ярослав%20Прокошкин&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Системный%20аналитик%20%7C%20AI%20%26%20автоматизация&descAlignY=60&descSize=18" width="100%" />
-
-<a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2600&pause=850&color=38BDF8&center=true&vCenter=true&width=760&lines=%D0%9F%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B6%D1%83+%D0%B8%D0%B4%D0%B5%D0%B8+%D0%B2+%D0%BF%D0%BE%D0%BD%D1%8F%D1%82%D0%BD%D1%8B%D0%B5+%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B;%D0%A2%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F+%E2%86%92+%D0%BB%D0%BE%D0%B3%D0%B8%D0%BA%D0%B0+%E2%86%92+%D1%80%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%82;AI+%D0%B8+%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F+%7C+%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5+%7C+API" alt="Анимированный текст о системном анализе" /></a>
+<img src="https://raw.githubusercontent.com/sk8teJ/sk8tej/main/assets/profile/hero.svg" width="100%" alt="Анимированная терминальная карточка Ярослава — системного аналитика" />
 
 <br/>
 
+<a href="https://yaroslav-portfolio.yaroslav-prokoshkin2134.workers.dev"><img src="https://img.shields.io/badge/МОЁ_ПОРТФОЛИО-101827?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" /></a>
+<a href="https://github.com/sk8teJ?tab=repositories"><img src="https://img.shields.io/badge/МОИ_ПРОЕКТЫ-101827?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="mailto:yaroslav.prokoshkin2134@gmail.com"><img src="https://img.shields.io/badge/НАПИСАТЬ_МНЕ-101827?style=for-the-badge&logo=gmail&logoColor=EA4335" /></a>
+
+</div>
+
+<br/>
 <a href="https://yaroslav-portfolio.yaroslav-prokoshkin2134.workers.dev"><img src="https://img.shields.io/badge/МОЁ_ПОРТФОЛИО-101827?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" /></a>
 <a href="https://github.com/sk8teJ?tab=repositories"><img src="https://img.shields.io/badge/МОИ_ПРОЕКТЫ-101827?style=for-the-badge&logo=github&logoColor=white" /></a>
 <a href="mailto:yaroslav.prokoshkin2134@gmail.com"><img src="https://img.shields.io/badge/НАПИСАТЬ_МНЕ-101827?style=for-the-badge&logo=gmail&logoColor=EA4335" /></a>

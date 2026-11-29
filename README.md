@@ -1,127 +1,115 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/sk8teJ/yaroslav-portfolio/main/assets/github-profile-banner.svg" alt="Ярослав — системный аналитик" width="100%">
 
-  <p>
-    <a href="https://yaroslav-portfolio.yaroslav-prokoshkin2134.workers.dev">Портфолио</a>
-    &nbsp;·&nbsp;
-    <a href="https://github.com/sk8teJ?tab=repositories">Репозитории</a>
-    &nbsp;·&nbsp;
-    <a href="https://github.com/sk8teJ">GitHub</a>
-  </p>
-</div>
+<a href="https://github.com/sk8teJ">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:2563eb,100:06b6d4&height=230&section=header&text=Yaroslav%20Prokoshkin&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=System%20Analyst%20%7C%20AI%20%26%20Automation&descAlignY=58&descSize=18" width="100%" />
+</a>
 
----
-
-## О себе
-
-Системный аналитик. Работаю на стыке бизнес-задач и технической реализации: разбираю запросы, структурирую требования, описываю пользовательские сценарии, бизнес-правила и логику взаимодействия систем.
-
-В проектах уделяю внимание тому, чтобы задача была понятна всем участникам разработки: от исходной потребности и ограничений до ожидаемого поведения системы, структуры данных и критериев проверки.
-
-## Ключевые направления
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Требования и процессы</h3>
-      <ul>
-        <li>Сбор, анализ и декомпозиция требований</li>
-        <li>Функциональные и нефункциональные требования</li>
-        <li>Пользовательские сценарии и критерии приёмки</li>
-        <li>Бизнес-правила и анализ процессов AS-IS / TO-BE</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Системы и интеграции</h3>
-      <ul>
-        <li>Принципы взаимодействия через REST API</li>
-        <li>HTTP, JSON, запросы и ответы</li>
-        <li>Интеграционные сценарии</li>
-        <li>Реляционные модели данных и PostgreSQL</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Анализ и документация</h3>
-      <ul>
-        <li>Описание логики и граничных сценариев</li>
-        <li>Постановка задач и технические спецификации</li>
-        <li>Моделирование процессов и взаимодействий</li>
-        <li>Проверка требований и тестирование сценариев</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Технический инструментарий</h3>
-      <ul>
-        <li>SQL и PostgreSQL</li>
-        <li>Python для прототипирования и работы с данными</li>
-        <li>Git, GitHub и инструменты работы с API</li>
-        <li>LLM-интеграции и автоматизация процессов</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
-## Проекты
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/sk8teJ/ai-knowledge-assistant">
-        <img src="https://raw.githubusercontent.com/sk8teJ/ai-knowledge-assistant/main/assets/readme-banner.svg" alt="Ассистент по базе знаний" width="100%">
-      </a>
-      <h3><a href="https://github.com/sk8teJ/ai-knowledge-assistant">Ассистент по базе знаний</a></h3>
-      <p>Поиск по документам PDF, DOCX и TXT с формированием ответов и ссылками на исходные фрагменты.</p>
-      <p><sub><strong>Системный анализ:</strong> логика поиска, обработка документов, прослеживаемость источников и пользовательский сценарий.</sub></p>
-      <p><sub>Python · Streamlit · Gemini · ChromaDB</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/sk8teJ/ai-request-manager">
-        <img src="https://raw.githubusercontent.com/sk8teJ/ai-request-manager/main/assets/readme-banner.svg" alt="Менеджер обращений" width="100%">
-      </a>
-      <h3><a href="https://github.com/sk8teJ/ai-request-manager">Менеджер обращений</a></h3>
-      <p>Обработка обращений из Telegram: классификация, приоритизация, маршрутизация и отправка уведомлений.</p>
-      <p><sub><strong>Системный анализ:</strong> жизненный цикл заявки, правила обработки, условия маршрутизации и интеграции.</sub></p>
-      <p><sub>n8n · Gemini · Telegram</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <a href="https://github.com/sk8teJ/business-process-analytics">
-        <img src="https://raw.githubusercontent.com/sk8teJ/business-process-analytics/main/assets/readme-banner.svg" alt="Анализ бизнес-процессов" width="100%">
-      </a>
-      <h3><a href="https://github.com/sk8teJ/business-process-analytics">Анализ бизнес-процессов</a></h3>
-      <p>Анализ операционных показателей с использованием PostgreSQL, SQL-метрик, дашборда и сценарного калькулятора эффекта автоматизации.</p>
-      <p><sub><strong>Системный анализ:</strong> показатели процессов, структура данных, аналитические требования и поддержка принятия решений.</sub></p>
-      <p><sub>Python · PostgreSQL · SQL · Pandas · Streamlit · Plotly</sub></p>
-    </td>
-  </tr>
-</table>
-
-## Проектная деятельность
-
-- **IT_ONE Cup Code & Analyst 2025 — «Финансовый радар»:** исследование предметной области и данных, подготовка контекста для постановки задачи разработчикам, проработка пользовательских сценариев и логики анализа подозрительных операций, тестирование.
-- **«Цифровой прорыв» 2024 — анализ резюме:** проработка логики взаимодействия с языковой моделью, пользовательское тестирование и сбор обратной связи для сервиса оценки зарплатных ожиданий.
-- **Хакатон «Газпром нефти» — сопоставление компетенций:** разработка пользовательского интерфейса и взаимодействие с командой при создании решения для сопоставления навыков IT-специалистов с требованиями рынка.
-
-## Технологии
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Turning+business+problems+into+clear+systems;Requirements+%E2%86%92+logic+%E2%86%92+working+solutions;AI+automation+%7C+Data+%7C+Integrations" alt="Typing SVG" /></a>
 
 <p>
-  <img alt="SQL" src="https://img.shields.io/badge/SQL-333333?style=flat-square&logo=postgresql&logoColor=white">
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-333333?style=flat-square&logo=postgresql&logoColor=white">
-  <img alt="Python" src="https://img.shields.io/badge/Python-333333?style=flat-square&logo=python&logoColor=white">
-  <img alt="REST API" src="https://img.shields.io/badge/REST%20API-333333?style=flat-square">
-  <img alt="JSON" src="https://img.shields.io/badge/JSON-333333?style=flat-square&logo=json&logoColor=white">
-  <img alt="Git" src="https://img.shields.io/badge/Git-333333?style=flat-square&logo=git&logoColor=white">
-  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-333333?style=flat-square&logo=github&logoColor=white">
-  <img alt="Pandas" src="https://img.shields.io/badge/Pandas-333333?style=flat-square&logo=pandas&logoColor=white">
-  <img alt="n8n" src="https://img.shields.io/badge/n8n-333333?style=flat-square&logo=n8n&logoColor=white">
-  <img alt="Gemini" src="https://img.shields.io/badge/Gemini-333333?style=flat-square&logo=googlegemini&logoColor=white">
+  <a href="https://yaroslav-portfolio.yaroslav-prokoshkin2134.workers.dev"><img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=googlechrome&logoColor=38bdf8" /></a>
+  <a href="https://github.com/sk8teJ?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0f172a?style=for-the-badge&logo=github&logoColor=ffffff" /></a>
+  <a href="https://github.com/sk8teJ"><img src="https://komarev.com/ghpvc/?username=sk8teJ&style=for-the-badge&color=0ea5e9&label=PROFILE+VIEWS" /></a>
 </p>
 
----
+</div>
+
+## 🧭 About me
+
+I am a **System Analyst** working at the intersection of business needs, data and technology. I translate vague ideas into requirements, scenarios, business rules, integrations and testable solutions.
+
+> **From business problem → to clear logic → to a working product.**
+
+## ⚡ What I do
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>🔍 Analysis & requirements</h3>
+
+- Functional and non-functional requirements
+- User stories, use cases and acceptance criteria
+- AS-IS / TO-BE process modelling
+- Edge cases and business rules
+</td>
+<td width="50%" valign="top">
+<h3>🔗 Systems & integrations</h3>
+
+- REST API, HTTP, JSON
+- Telegram and n8n automation
+- Relational data models
+- PostgreSQL and SQL analytics
+</td>
+</tr>
+</table>
+
+## 🛠️ Tech stack
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,postgres,js,html,css,git,github,docker" />
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/LLM-Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white" />
+<img src="https://img.shields.io/badge/Automation-n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
+<img src="https://img.shields.io/badge/Data-Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/UI-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+</p>
+
+## 🚀 Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>🤖 <a href="https://github.com/sk8teJ/ai-knowledge-assistant">AI Knowledge Assistant</a></h3>
+RAG assistant for searching PDF, DOCX and TXT documents with source-aware answers.
+
+<strong>Python · Streamlit · Gemini · ChromaDB</strong>
+</td>
+<td width="50%" valign="top">
+<h3>📨 <a href="https://github.com/sk8teJ/ai-request-manager">AI Request Manager</a></h3>
+Automation of Telegram requests: classification, prioritisation, routing and notifications.
+
+<strong>n8n · Gemini · Telegram</strong>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>📊 <a href="https://github.com/sk8teJ/business-process-analytics">Business Process Analytics</a></h3>
+Process metrics, SQL analytics and an automation-effect calculator in an interactive dashboard.
+
+<strong>Python · PostgreSQL · Pandas · Plotly</strong>
+</td>
+<td width="50%" valign="top">
+<h3>🌐 <a href="https://github.com/sk8teJ/yaroslav-portfolio">Portfolio</a></h3>
+A visual portfolio about system analysis, Prompt Engineering and AI Automation.
+</td>
+</tr>
+</table>
+
+## 📈 GitHub activity
 
 <div align="center">
-  <sub>От бизнес-задачи — к понятной логике и работающему решению.</sub>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=sk8teJ&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sk8teJ&layout=compact&theme=tokyonight&hide_border=true" />
+</div>
+
+<div align="center">
+<img src="https://streak-stats.demolab.com?user=sk8teJ&theme=tokyonight&hide_border=true" />
+</div>
+
+## 🐍 Contributions
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/sk8teJ/sk8tej/output/github-contribution-grid-snake.svg" alt="Contribution snake animation" width="100%" />
+</div>
+
+<div align="center">
+
+### Let’s build something useful.
+
+<a href="mailto:your-email@example.com">Contact me</a> · <a href="https://github.com/sk8teJ?tab=repositories">Explore my repositories</a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:2563eb,100:0f172a&height=110&section=footer" width="100%" />
+
 </div>

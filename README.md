@@ -14,36 +14,36 @@
 
 </div>
 
-## 🧭 About me
+## 🧭 Обо мне
 
-I am a **System Analyst** working at the intersection of business needs, data and technology. I translate vague ideas into requirements, scenarios, business rules, integrations and testable solutions.
+Я системный аналитик. Помогаю превращать бизнес-задачи в понятные требования, сценарии, правила, интеграции и решения, которые можно проверить.
 
-> **From business problem → to clear logic → to a working product.**
+**От бизнес-задачи — к понятной логике и работающему продукту.**
 
-## ⚡ What I do
+## ⚡ Чем занимаюсь
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3>🔍 Analysis & requirements</h3>
+<h3>🔍 Анализ и требования</h3>
 
-- Functional and non-functional requirements
-- User stories, use cases and acceptance criteria
-- AS-IS / TO-BE process modelling
-- Edge cases and business rules
+- Функциональные и нефункциональные требования
+- User Story, Use Case и критерии приёмки
+- Моделирование процессов AS-IS / TO-BE
+- Пограничные сценарии и бизнес-правила
 </td>
 <td width="50%" valign="top">
-<h3>🔗 Systems & integrations</h3>
+<h3>🔗 Системы и интеграции</h3>
 
 - REST API, HTTP, JSON
-- Telegram and n8n automation
-- Relational data models
-- PostgreSQL and SQL analytics
+- Автоматизация в Telegram и n8n
+- Реляционные модели данных
+- PostgreSQL и аналитика на SQL
 </td>
 </tr>
 </table>
 
-## 🛠️ Tech stack
+## 🛠️ Технологии
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=python,postgres,js,html,css,git,github,docker" />
@@ -56,19 +56,19 @@ I am a **System Analyst** working at the intersection of business needs, data an
 <img src="https://img.shields.io/badge/UI-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
 </p>
 
-## 🚀 Featured projects
+## 🚀 Избранные проекты
 
 <table>
 <tr>
 <td width="50%" valign="top">
 <h3>🤖 <a href="https://github.com/sk8teJ/ai-knowledge-assistant">AI Knowledge Assistant</a></h3>
-RAG assistant for searching PDF, DOCX and TXT documents with source-aware answers.
+RAG-ассистент для поиска по PDF, DOCX и TXT с ответами и ссылками на источники.
 
 <strong>Python · Streamlit · Gemini · ChromaDB</strong>
 </td>
 <td width="50%" valign="top">
 <h3>📨 <a href="https://github.com/sk8teJ/ai-request-manager">AI Request Manager</a></h3>
-Automation of Telegram requests: classification, prioritisation, routing and notifications.
+Автоматизация обращений из Telegram: классификация, приоритизация, маршрутизация и уведомления.
 
 <strong>n8n · Gemini · Telegram</strong>
 </td>
@@ -76,18 +76,18 @@ Automation of Telegram requests: classification, prioritisation, routing and not
 <tr>
 <td width="50%" valign="top">
 <h3>📊 <a href="https://github.com/sk8teJ/business-process-analytics">Business Process Analytics</a></h3>
-Process metrics, SQL analytics and an automation-effect calculator in an interactive dashboard.
+Метрики процессов, SQL-аналитика и расчёт эффекта автоматизации в интерактивной панели.
 
 <strong>Python · PostgreSQL · Pandas · Plotly</strong>
 </td>
 <td width="50%" valign="top">
 <h3>🌐 <a href="https://github.com/sk8teJ/yaroslav-portfolio">Portfolio</a></h3>
-A visual portfolio about system analysis, Prompt Engineering and AI Automation.
+Портфолио о системном анализе, Prompt Engineering и AI Automation.
 </td>
 </tr>
 </table>
 
-## 📈 GitHub activity
+## 📈 Активность на GitHub
 
 <div align="center">
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=sk8teJ&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
@@ -98,15 +98,15 @@ A visual portfolio about system analysis, Prompt Engineering and AI Automation.
 <img src="https://streak-stats.demolab.com?user=sk8teJ&theme=tokyonight&hide_border=true" />
 </div>
 
-## 🐍 Contributions
+## 🐍 Змейка вкладов GitHub
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/sk8teJ/sk8tej/output/github-contribution-grid-snake.svg" alt="Contribution snake animation" width="100%" />
+<img src="https://raw.githubusercontent.com/sk8teJ/sk8tej/output/github-contribution-grid-snake.svg" alt="Змейка, которая пробегает по сетке вкладов GitHub" width="100%" />
 </div>
 
 <div align="center">
 
-### Let’s build something useful.
+### Давай создадим что-нибудь полезное.
 
 <a href="mailto:yaroslav.prokoshkin2134@gmail.com">Contact me</a> · <a href="https://github.com/sk8teJ?tab=repositories">Explore my repositories</a>
 

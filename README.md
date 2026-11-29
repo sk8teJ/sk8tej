@@ -101,7 +101,7 @@ RAG-ассистент для поиска по PDF, DOCX и TXT с ответа
 ## 🐍 Змейка вкладов GitHub
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/sk8teJ/sk8tej/main/github-contribution-grid-snake.svg" alt="Змейка, которая пробегает по сетке вкладов GitHub" width="100%" />
+<p>Анимация появится после настройки GitHub Actions для генерации SVG.</p>
 </div>
 
 <div align="center">

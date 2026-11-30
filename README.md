@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/sk8teJ/sk8tej/main/assets/profile/hero-terminal.svg?v=coin-1" width="100%" alt="Терминальная карточка Ярослава Прокошкина: системный анализ, Python, SQL и AI" />
+<img src="https://raw.githubusercontent.com/sk8teJ/sk8tej/main/assets/profile/hero-terminal.svg?v=coin-3d-1" width="100%" alt="Терминальная карточка Ярослава Прокошкина: системный анализ, Python, SQL и AI" />
 
 <br/>
 

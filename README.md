@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/sk8teJ/sk8tej/main/assets/profile/hero.svg" width="100%" alt="Анимированная терминальная карточка Ярослава — системного аналитика" />
+<img src="https://raw.githubusercontent.com/sk8teJ/sk8tej/main/assets/profile/hero-terminal.svg" width="100%" alt="Терминальная карточка Ярослава Прокошкина: системный анализ, Python, SQL и AI" />
 
 <br/>
 
@@ -11,11 +11,6 @@
 </div>
 
 <br/>
-<a href="https://yaroslav-portfolio.yaroslav-prokoshkin2134.workers.dev"><img src="https://img.shields.io/badge/МОЁ_ПОРТФОЛИО-101827?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" /></a>
-<a href="https://github.com/sk8teJ?tab=repositories"><img src="https://img.shields.io/badge/МОИ_ПРОЕКТЫ-101827?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="mailto:yaroslav.prokoshkin2134@gmail.com"><img src="https://img.shields.io/badge/НАПИСАТЬ_МНЕ-101827?style=for-the-badge&logo=gmail&logoColor=EA4335" /></a>
-
-</div>
 
 <br/>
 

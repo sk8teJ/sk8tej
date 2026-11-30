@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="378" viewBox="0 0 846 378" role="img" aria-labelledby="title desc">
+<title id="title">Ярослав Прокошкин — системный аналитик</title>
+<desc id="desc">Терминальная карточка профиля Ярослава: системный анализ, требования, API, Python и AI-автоматизация.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#090b10"/><stop offset="1" stop-color="#171717"/></linearGradient>
+  <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#171717"/><stop offset="1" stop-color="#101010"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#b5f36b" stop-opacity=".24"/><stop offset="1" stop-color="#b5f36b" stop-opacity="0"/></radialGradient>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="9" stdDeviation="12" flood-color="#000" flood-opacity=".55"/></filter>
+  <style>
+    text{font-family:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace}
+    .dim{fill:#777}.soft{fill:#bdbdbd}.bright{fill:#f2f2f2}.lime{fill:#c4f47a}
+    .rule{stroke:#343434;stroke-width:1}
+    .dots{animation:blink 1.2s steps(2,start) infinite}
+    .orbit{transform-origin:156px 180px;animation:spin 24s linear infinite}
+    .pulse{animation:pulse 3.2s ease-in-out infinite}
+    .cursor{animation:blink .9s steps(2,start) infinite}
+    @keyframes blink{to{opacity:.18}}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    @keyframes pulse{50%{opacity:.5}}
+    @media(prefers-reduced-motion:reduce){.dots,.orbit,.pulse,.cursor{animation:none}}
+  </style>
+</defs>
+<rect x="4" y="4" width="838" height="370" rx="12" fill="#050608" stroke="#454545"/>
+<text x="28" y="28" fill="#e9e9e9" font-size="12">sk8teJ <tspan class="dim">/ README.md</tspan></text>
+<g filter="url(#shadow)">
+  <rect x="27" y="49" width="792" height="302" rx="16" fill="url(#bg)" stroke="#282828"/>
+  <path d="M43 49h760a16 16 0 0 1 16 16v18H27V65a16 16 0 0 1 16-16z" fill="url(#bar)"/>
+  <circle cx="49" cy="66" r="4" fill="#555"/><circle cx="63" cy="66" r="4" fill="#444"/><circle cx="77" cy="66" r="4" fill="#383838"/>
+  <text x="423" y="70" text-anchor="middle" class="dim" font-size="10">~/sk8teJ</text>
+  <rect x="42" y="91" width="762" height="161" rx="10" fill="#0b0b0b" stroke="#383838"/>
+  <text x="58" y="108" class="dim" font-size="10">Ярослав</text>
+  <line x1="264" y1="111" x2="264" y2="235" class="rule"/>
+  <text x="153" y="128" text-anchor="middle" class="bright" font-size="13" font-weight="700">Ярослав Прокошкин</text>
+  <circle cx="153" cy="183" r="57" fill="url(#glow)" class="pulse"/>
+  <g class="orbit" fill="none" stroke="#c4f47a" stroke-opacity=".6">
+    <ellipse cx="153" cy="180" rx="48" ry="17" stroke-width="1.2"/>
+    <ellipse cx="153" cy="180" rx="48" ry="17" stroke-width="1.2" transform="rotate(60 153 180)"/>
+    <ellipse cx="153" cy="180" rx="48" ry="17" stroke-width="1.2" transform="rotate(120 153 180)"/>
+    <circle cx="153" cy="180" r="3" fill="#e4ffbd" stroke="none"/>
+  </g>
+  <g text-anchor="middle" class="lime" font-size="6.5">
+    <text x="153" y="157">░▒▓█▓▒░</text><text x="153" y="166">▒▓███▓▒</text>
+    <text x="153" y="175">▓██ ░ ██▓</text><text x="153" y="184">██ ░▒░ ██</text>
+    <text x="153" y="193">▓██ ░ ██▓</text><text x="153" y="202">▒▓███▓▒</text>
+    <text x="153" y="211">░▒▓█▓▒░</text>
+  </g>
+  <text x="153" y="237" text-anchor="middle" class="dim" font-size="9">системный анализ · AI</text>
+  <text x="285" y="126" class="bright" font-size="11" font-weight="700">Обо мне</text>
+  <text x="285" y="143" class="soft" font-size="10">Связываю бизнес-задачи, данные и разработку.</text>
+  <text x="285" y="158" class="soft" font-size="10">Превращаю требования в понятную логику систем.</text>
+  <line x1="285" y1="169" x2="782" y2="169" class="rule"/>
+  <text x="285" y="188" class="bright" font-size="11" font-weight="700">Стек</text>
+  <text x="285" y="205" class="soft" font-size="10">Python · SQL · PostgreSQL · REST API · React</text>
+  <text x="285" y="220" class="soft" font-size="10">AI · LLM · n8n · Supabase</text>
+  <text x="285" y="239" class="bright" font-size="11" font-weight="700">Сейчас</text>
+  <text x="344" y="239" class="soft" font-size="10">создаю AI-инструменты и разбираю процессы</text>
+  <rect x="42" y="265" width="762" height="42" rx="8" fill="#0b0b0b" stroke="#383838"/>
+  <text x="56" y="291" class="lime" font-size="13">&gt;</text>
+  <rect x="70" y="278" width="8" height="15" fill="#e8e8e8" class="cursor"/>
+  <text x="87" y="291" class="soft" font-size="11">«От задачи — к ясным требованиям и рабочему решению»</text>
+  <text x="43" y="328" class="dim" font-size="9">Enter — проекты <tspan class="dots">···</tspan> GitHub · портфолио · аналитика</text>
+</g>
+</svg>

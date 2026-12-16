@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" alt="Yaroslav Prokoshkin — Systems Analyst" src="https://capsule-render.vercel.app/api?type=rect&color=0:101820,100:29465B&height=190&section=header&text=YAROSLAV%20PROKOSHKIN&fontSize=35&fontColor=F4F1EA&fontAlignY=43&desc=SYSTEMS%20ANALYST%20%2F%20AI%20AUTOMATION&descSize=15&descAlignY=65" />
+<img width="100%" alt="Systems Analysis & AI" src="https://capsule-render.vercel.app/api?type=rect&color=0:101820,100:29465B&height=190&section=header&text=SYSTEMS%20ANALYSIS%20%26%20AI&fontSize=35&fontColor=F4F1EA&fontAlignY=43&desc=REQUIREMENTS%20%2F%20DATA%20%2F%20AUTOMATION&descSize=15&descAlignY=65" />
 
 [Портфолио ↗](https://yaroslav-portfolio.yaroslav-prokoshkin2134.workers.dev) &nbsp; / &nbsp; [Репозитории ↗](https://github.com/sk8teJ?tab=repositories) &nbsp; / &nbsp; [Email ↗](mailto:yaroslav.prokoshkin2134@gmail.com)
 
@@ -8,7 +8,7 @@
 
 ## 01 / Профиль
 
-**Ярослав Прокошкин — системный аналитик.**
+**Системный анализ и искусственный интеллект.**
 
 Проектирую информационные системы на стыке бизнес-процессов, данных и разработки. Работаю с требованиями, интеграциями и автоматизацией. Отдельное направление — применение LLM и RAG в прикладных задачах.
 
@@ -90,7 +90,7 @@
 
 <div align="center">
 
-**YAROSLAV PROKOSHKIN**  
+**SYSTEMS ANALYSIS & AI**  
 Systems Analysis · Data · AI Automation
 
 [Portfolio](https://yaroslav-portfolio.yaroslav-prokoshkin2134.workers.dev) &nbsp; / &nbsp; [Contact](mailto:yaroslav.prokoshkin2134@gmail.com)

@@ -1,167 +1,98 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/sk8teJ/sk8tej/main/assets/profile/hero-terminal.svg?v=coin-3d-2" width="100%" alt="Терминальная карточка Ярослава Прокошкина: системный анализ, Python, SQL и AI" />
+<img width="100%" alt="Yaroslav Prokoshkin — Systems Analyst" src="https://capsule-render.vercel.app/api?type=rect&color=0:101820,100:29465B&height=190&section=header&text=YAROSLAV%20PROKOSHKIN&fontSize=35&fontColor=F4F1EA&fontAlignY=43&desc=SYSTEMS%20ANALYST%20%2F%20AI%20AUTOMATION&descSize=15&descAlignY=65" />
 
-<br />
-
-<a href="https://yaroslav-portfolio.yaroslav-prokoshkin2134.workers.dev"><img src="https://img.shields.io/badge/ПОРТФОЛИО-101827?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" /></a>
-<a href="https://github.com/sk8teJ?tab=repositories"><img src="https://img.shields.io/badge/ПРОЕКТЫ-101827?style=for-the-badge&logo=github&logoColor=FFFFFF" /></a>
-<a href="mailto:yaroslav.prokoshkin2134@gmail.com"><img src="https://img.shields.io/badge/СВЯЗАТЬСЯ-101827?style=for-the-badge&logo=gmail&logoColor=EA4335" /></a>
-
-<br /><br />
-
-<a href="#что-я-делаю">Что я делаю</a> · <a href="#избранные-проекты">Проекты</a> · <a href="#инструменты">Инструменты</a> · <a href="#давайте-соберём-решение">Контакты</a>
+[Портфолио ↗](https://yaroslav-portfolio.yaroslav-prokoshkin2134.workers.dev) &nbsp; / &nbsp; [Репозитории ↗](https://github.com/sk8teJ?tab=repositories) &nbsp; / &nbsp; [Email ↗](mailto:yaroslav.prokoshkin2134@gmail.com)
 
 </div>
 
-<br />
+## 01 / Профиль
 
-<table>
-<tr>
-<td width="58%" valign="top">
+**Ярослав Прокошкин — системный аналитик.**
 
-## Привет, я Ярослав 👋
+Проектирую информационные системы на стыке бизнес-процессов, данных и разработки. Работаю с требованиями, интеграциями и автоматизацией. Отдельное направление — применение LLM и RAG в прикладных задачах.
 
-Системный аналитик на стыке **бизнеса, данных и разработки**.
+| Направление | Результат работы |
+| :--- | :--- |
+| Requirements engineering | User Stories, Use Cases, бизнес-правила, критерии приёмки |
+| Systems design | Модели процессов AS-IS / TO-BE, сценарии взаимодействия, API-контракты |
+| Data & analytics | SQL-запросы, анализ метрик, дашборды |
+| AI & automation | RAG-системы, автоматизация обращений, рабочие прототипы |
 
-Превращаю размытые идеи и сложные процессы в понятные требования, рабочие интеграции и продукты, которые можно измерять.
+## 02 / Избранные проекты
 
-> **Понять задачу → выстроить логику → запустить решение.**
+<sub>SELECTED WORK — ANALYSIS, ENGINEERING & AUTOMATION</sub>
 
-</td>
-<td width="42%" valign="top">
+### [AI Knowledge Assistant ↗](https://github.com/sk8teJ/ai-knowledge-assistant)
 
-### Сейчас в фокусе
+Поиск ответов по внутренним документам PDF, DOCX и TXT с указанием источников. Прикладная реализация RAG.
 
-- системный и бизнес-анализ
-- AI-инструменты и RAG
-- автоматизация процессов
-- REST API и интеграции
-- SQL и аналитика данных
+`Python` `Gemini` `ChromaDB` `RAG`
 
-</td>
-</tr>
-</table>
+---
 
-## Что я делаю
+### [AI Request Manager ↗](https://github.com/sk8teJ/ai-request-manager)
 
-<table>
-<tr>
-<td width="33%" valign="top">
+Автоматизация обработки входящих обращений: классификация, определение приоритета и маршрутизация сообщений из Telegram.
 
-### 01 · Анализ
+`n8n` `Gemini` `Telegram`
 
-Собираю контекст, нахожу реальные потребности и превращаю их в проверяемые требования.
+---
 
-<sub>AS-IS / TO-BE · User Story · Use Case · бизнес-правила · edge cases</sub>
+### [Business Process Analytics ↗](https://github.com/sk8teJ/business-process-analytics)
 
-</td>
-<td width="33%" valign="top">
+Аналитический дашборд для мониторинга показателей бизнес-процессов и оценки эффекта автоматизации.
 
-### 02 · Проектирование
+`Python` `PostgreSQL` `Pandas` `Plotly`
 
-Продумываю сценарии, контракты и взаимодействие систем до начала разработки.
+---
 
-<sub>REST API · HTTP · JSON · интеграции · SQL · PostgreSQL</sub>
+### [Personal Portfolio ↗](https://github.com/sk8teJ/yaroslav-portfolio)
 
-</td>
-<td width="33%" valign="top">
+Подборка кейсов по системному анализу, Prompt Engineering и AI Automation.
 
-### 03 · Автоматизация
+[Открыть портфолио](https://yaroslav-portfolio.yaroslav-prokoshkin2134.workers.dev)
 
-Помогаю убрать ручную рутину и довести решение до работающего прототипа.
+## 03 / Технологии
 
-<sub>AI · n8n · Telegram · Python · Streamlit · аналитика</sub>
-
-</td>
-</tr>
-</table>
-
-## Избранные проекты
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🤖 [AI Knowledge Assistant](https://github.com/sk8teJ/ai-knowledge-assistant)
-
-Поиск ответов в PDF, DOCX и TXT с отображением источников.
-
-`Python` · `Gemini` · `RAG` · `ChromaDB`
-
-</td>
-<td width="50%" valign="top">
-
-### 📨 [AI Request Manager](https://github.com/sk8teJ/ai-request-manager)
-
-Классификация, приоритизация и маршрутизация обращений из Telegram.
-
-`n8n` · `Gemini` · `Telegram`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📊 [Business Process Analytics](https://github.com/sk8teJ/business-process-analytics)
-
-Дашборд для анализа метрик процессов и оценки эффекта автоматизации.
-
-`Python` · `PostgreSQL` · `Pandas` · `Plotly`
-
-</td>
-<td width="50%" valign="top">
-
-### 🌐 [Портфолио](https://github.com/sk8teJ/yaroslav-portfolio)
-
-Кейсы по системному анализу, Prompt Engineering и AI Automation.
-
-<a href="https://yaroslav-portfolio.yaroslav-prokoshkin2134.workers.dev">Открыть сайт ↗</a>
-
-</td>
-</tr>
-</table>
-
-## Инструменты
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,postgres,js,html,css,git,github,docker" alt="Python, PostgreSQL, JavaScript, HTML, CSS, Git, GitHub, Docker" />
-<br /><br />
-<img src="https://img.shields.io/badge/LLM-Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white" />
-<img src="https://img.shields.io/badge/Automation-n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
-<img src="https://img.shields.io/badge/Data-Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/Apps-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+<p>
+<img src="https://skillicons.dev/icons?i=python,postgres,git,github,docker,js,html,css&theme=dark" alt="Python, PostgreSQL, Git, GitHub, Docker, JavaScript, HTML, CSS" />
 </p>
 
-## Как я работаю
+| Область | Инструменты и методы |
+| :--- | :--- |
+| Анализ | User Story · Use Case · AS-IS / TO-BE |
+| Интеграции | REST API · HTTP · JSON |
+| Данные | SQL · PostgreSQL · Pandas · Plotly |
+| AI | Gemini · RAG · ChromaDB · n8n |
+| Прототипирование | Python · Streamlit · Git |
+
+## 04 / Подход к проектированию
+
+```text
+01  DISCOVER    →  Контекст, проблема и ограничения
+02  DEFINE      →  Требования и критерии приёмки
+03  DESIGN      →  Модель решения и интеграции
+04  BUILD       →  Рабочий прототип
+05  VALIDATE    →  Проверка сценариев и метрик
+```
+
+## 05 / GitHub Activity
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sk8teJ/sk8tej/output/github-contribution-grid-snake.svg" />
+  <img width="100%" alt="GitHub contribution activity" src="https://raw.githubusercontent.com/sk8teJ/sk8tej/output/github-contribution-grid-snake.svg" />
+</picture>
+</p>
+
+---
 
 <div align="center">
 
-`01` Контекст &nbsp;→&nbsp; `02` Требования &nbsp;→&nbsp; `03` Модель решения &nbsp;→&nbsp; `04` Прототип &nbsp;→&nbsp; `05` Проверка
+**YAROSLAV PROKOSHKIN**  
+Systems Analysis · Data · AI Automation
 
-</div>
-
-<br />
-
-> Хорошая система начинается не с кода, а с точного понимания того, **какую проблему мы решаем и как поймём, что решили её хорошо**.
-
-## Мои вклады
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/sk8teJ/sk8tej/output/github-contribution-grid-snake.svg" alt="Анимированная змейка на графике вкладов GitHub" width="100%" />
-</p>
-
-## Давайте соберём решение
-
-Если у вас есть процесс, который можно сделать понятнее, быстрее или умнее — [напишите мне](mailto:yaroslav.prokoshkin2134@gmail.com).
-
-<div align="center">
-
-<a href="mailto:yaroslav.prokoshkin2134@gmail.com"><img src="https://img.shields.io/badge/ОБСУДИТЬ_ЗАДАЧУ-38BDF8?style=for-the-badge&logo=gmail&logoColor=08111F" /></a>
-<a href="https://yaroslav-portfolio.yaroslav-prokoshkin2134.workers.dev"><img src="https://img.shields.io/badge/ПОСМОТРЕТЬ_КЕЙСЫ-101827?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" /></a>
-
-<br /><br />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,55:14213d,100:080b18&height=110&section=footer" width="100%" />
+[Portfolio](https://yaroslav-portfolio.yaroslav-prokoshkin2134.workers.dev) &nbsp; / &nbsp; [Contact](mailto:yaroslav.prokoshkin2134@gmail.com)
 
 </div>
